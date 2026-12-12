@@ -100,7 +100,7 @@ class GuidanceCounselor(Person):
         print(self.name, "is a guidance counselor.")
 
 counselor = GuidanceCounselor("Ms. Y", 40)
-counselor.get_name
+counselor.get_name()
 counselor.get_age()
 counselor.assist_students()
 
