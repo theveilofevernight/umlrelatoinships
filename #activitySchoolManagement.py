@@ -1,4 +1,5 @@
 #activitySchoolManagement.py
+from abc import ABC, abstractmethod
 
 class Person:
     def __init__(self, name, age):
@@ -10,6 +11,10 @@ class Person:
 
     def get_name(self):
         print("Name: ", self.name)
+
+    @abstractmethod
+    def role(self):
+        pass
 
 
 class person1(Person):
