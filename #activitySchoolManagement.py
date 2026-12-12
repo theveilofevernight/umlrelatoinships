@@ -57,7 +57,6 @@ student = Student("Lisa", 20)
 student.get_name()
 student.get_age()
 student.study()
-student.role()
 
 class Teacher(Person):
     def __init__(self,name,age):
@@ -72,5 +71,39 @@ class Teacher(Person):
 teacher = Teacher("Mona", 30)
 teacher.get_name()
 teacher.get_age()
-teacher.teach()
-teacher.role()
+teacher.teach() 
+
+class Principal(Person):
+    def __init__(self,name,age):
+        super().__init__(name, age)
+
+    def manage_school(self):
+        print(self.name, "is managing the school.")
+
+    def role(self):
+        print(self.name, "is the principal.")
+
+principal = Principal("Mr. X", 55)
+principal.get_name()
+principal.get_age()
+principal.manage_school()
+
+
+class GuidanceCounselor(Person):
+    def __init__(self,name,age):
+        super().__init__(name, age)
+
+    def assist_students(self):
+        print(self.name, "is counseling students.")
+
+    def role(self):
+        print(self.name, "is a guidance counselor.")
+
+counselor = GuidanceCounselor("Ms. Y", 40)
+counselor.get_name
+counselor.get_age()
+counselor.assist_students()
+
+people = [student, teacher, principal, counselor]
+for person in people:
+    person.role()
