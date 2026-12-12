@@ -1,7 +1,7 @@
 #activitySchoolManagement.py
 from abc import ABC, abstractmethod
 
-class Person:
+class Person(ABC):
     def __init__(self, name, age):
         self.name = name
         self.age = age
@@ -17,10 +17,11 @@ class Person:
         pass
 
 
-class person1(Person):
+class Person1(Person):
     def __init__(self,name, age):
         self.name = name
         self.__age = 0
+        self.set_age(age)
 
     def set_age(self, age):
         if age >= 0:
@@ -34,8 +35,11 @@ class person1(Person):
     def get_age(self):  
         print("Age: ", self.__age)
 
+    def role(self):
+        print(self.name, "is a person.")
 
-person1 = Person("Lina", 20)
+
+person1 = Person1("Lina", 20)
 person1.get_name()
 person1.get_age()
 
