@@ -1,0 +1,67 @@
+#activitySchoolManagement.py
+
+class Person:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+    def get_age(self):
+        print("Age: ", self.age)
+
+    def get_name(self):
+        print("Name: ", self.name)
+
+
+class person1(Person):
+    def __init__(self,name, age):
+        self.name = name
+        self.__age = 0
+
+    def set_age(self, age):
+        if age >= 0:
+            self.__age = age
+        else:
+            print("Age cannot be negative.")
+
+    def get_name(self):
+        print("Name: ", self.name)
+
+    def get_age(self):  
+        print("Age: ", self.__age)
+
+
+person1 = Person("Lina", 20)
+person1.get_name()
+person1.get_age()
+
+#Its better to acces to easily change the age without breaking encapsulation
+
+class Student(Person):
+    def __init__(self, name, age):
+        super().__init__(name, age)
+    def study(self):
+        print("The student studies.")
+    def role(self):
+        print(self.name, "is a student.")
+
+student = Student("Lisa", 20)
+student.get_name()
+student.get_age()
+student.study()
+student.role()
+
+class Teacher(Person):
+    def __init__(self,name,age):
+        super().__init__(name, age)
+
+    def teach(self):
+        print(self.name, "is teaching.")
+
+    def role(self):
+        print(self.name, "is a teacher.")
+
+teacher = Teacher("Mona", 30)
+teacher.get_name()
+teacher.get_age()
+teacher.teach()
+teacher.role()
