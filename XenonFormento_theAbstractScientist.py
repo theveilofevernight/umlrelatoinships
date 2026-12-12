@@ -14,3 +14,4 @@ class TemperatureSensor(Sensor):
         print("Reading 24.5 °C ")
 
 my_sensor = Sensor()
+
